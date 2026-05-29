@@ -1,0 +1,25 @@
+# ── Spec sample from page 9 ──────────────────────────────────────────────────
+ADD_CHILD Flora Minerva Female
+GET_RELATIONSHIP Remus Maternal-Aunt
+GET_RELATIONSHIP Minerva Siblings
+
+# ── Spec sample 1 (page 10): mother not in tree ──────────────────────────────
+ADD_CHILD Luna Lola Female
+GET_RELATIONSHIP Luna Maternal-Aunt
+
+# ── Spec sample 2 (page 10): parent is male ──────────────────────────────────
+ADD_CHILD Ted Bella Female
+GET_RELATIONSHIP Remus Siblings
+
+# ── Spec sample 3 (page 10): Sister-In-Law ───────────────────────────────────
+GET_RELATIONSHIP Lily Sister-In-Law
+
+# ── Multi-word name support (quoted) ─────────────────────────────────────────
+GET_RELATIONSHIP "Queen Margaret" Son
+GET_RELATIONSHIP "Queen Margaret" Daughter
+
+# ── Additional relationship checks ───────────────────────────────────────────
+GET_RELATIONSHIP Hugo Paternal-Uncle
+GET_RELATIONSHIP Draco Maternal-Uncle
+GET_RELATIONSHIP Ron Paternal-Aunt
+GET_RELATIONSHIP Helen Brother-In-Law
